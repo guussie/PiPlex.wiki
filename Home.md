@@ -50,3 +50,50 @@ Create the mount at boot:
 
 Enter the following at the end of the file:
 
+    UUID=xxxxxxxx /mnt/usb ext4 defaults 0
+
+Create an AppleTalk share:
+
+    sudo apt-get install netatalk
+
+Stop the service:
+
+    sudo /etc/init.d/netatalk stop
+
+Open the configuration file:
+
+    sudo nano /etc/netatalk/afp.conf
+
+Edit the mount folder:
+
+    [Global]
+    guest account = pi
+
+    [Media]
+    path = mnt/usb/Media
+
+This assumes you have created a /Media folder on the drive. Otherwise, change the path appropriately
+
+Start the service again
+
+    sudo /etc/init.d/netatalk start
+
+Change the permissions of the shared drive:
+
+    sudo chmod -R 777 /mnt/usb
+
+Reboot:
+
+    sudo reboot
+
+Access the server and configure appropriately:
+
+    raspberrypi.local:32400/web/
+
+You can access and populate the shared drive from your Mac through the Finder. In the Menu Select "Go", then "Connect to server..."
+
+    afp://raspberrypi.local
+
+You may need to provide the login (Pi) and Password for the Raspberry Pi server.
+
+
