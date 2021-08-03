@@ -52,6 +52,8 @@ Enter the following at the end of the file:
 
     UUID=xxxxxxxx /mnt/usb ext4 defaults 0
 
+Source: [https://pimylifeup.com/raspberry-pi-afp/](https://pimylifeup.com/raspberry-pi-afp/)
+
 Create an AppleTalk share:
 
     sudo apt-get install netatalk
