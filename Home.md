@@ -76,13 +76,15 @@ Edit the mount folder:
 
 This assumes you have created a /Media folder on the drive. Otherwise, change the path appropriately
 
-Start the service again
-
-    sudo /etc/init.d/netatalk start
+Source: [https://superuser.com/questions/1472177/cant-use-usb-external-hard-drive-connected-to-raspberry-pi-4-for-time-machine-o](https://superuser.com/questions/1472177/cant-use-usb-external-hard-drive-connected-to-raspberry-pi-4-for-time-machine-o)
 
 Change the permissions of the shared drive:
 
     sudo chmod -R 777 /mnt/usb
+
+Start the service again
+
+    sudo /etc/init.d/netatalk start
 
 Reboot:
 
