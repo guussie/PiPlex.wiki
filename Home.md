@@ -7,7 +7,7 @@ Prepare an SD card with Raspbian Light, and allow ssh access.
 
 Configure the Raspberry Pi to your liking
 
-    sudo nano rasps-config
+    sudo nano raspi-config
 
 Don't forget to expand the file system. This will give the system enough memory to stream video files properly.
 
@@ -34,7 +34,7 @@ Install Plex Media Server
 
 Connect the usb (HDD or SSD) drive and reboot
 
-   sudo reboot
+    sudo reboot
 
 Create the share directory:
 
